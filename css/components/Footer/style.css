@@ -1,0 +1,45 @@
+#page-footer {
+    background-color: var(--color-6);
+    height: 50px ;
+}
+#page-footer-container {
+    height: 100%;
+    display: flex ;
+    align-items: center ;
+    justify-content: space-between;
+}
+#copyright {
+    color : white ;
+}
+#copyright p {
+    margin : unset ;
+    text-indent: 6px ;
+}
+#socials {
+    direction: ltr;
+}
+#socials ul {
+    display: flex;
+    column-gap: 10px ;
+}
+#socials ul li a {
+    display: inline-block;
+    width: 30px ;
+    height: 30px ;
+    font-size: 20px ;
+    background-color: var(--color-2);
+    border-radius: 3px ;
+    text-align: center ;
+    line-height: 30px ;
+    opacity: 0.8;
+    transition-property: opacity , background-color ;
+    transition-duration: 250ms ;
+    transition-timing-function: ease-in ;
+}
+#socials ul li a:hover {
+    background-color : var(--color-4);
+    opacity: 1 ;
+}
+#socials ul li a {
+    color : white ;
+}

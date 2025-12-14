@@ -1,0 +1,4 @@
+.container {
+    width: var(--col-11);
+    margin: 0 auto;
+}

@@ -1,0 +1,38 @@
+#mobile-page-nav {
+    width: 100%;
+    position: fixed;
+    top: 68px ;
+    left: 0;
+    background-color: var(--color-1);
+    transform: scaleY(0);
+    transition: transform 252ms linear 1ms;
+    transform-origin: top;
+    z-index: 1;
+}
+.show-mobile-nav {
+    transform: scaleY(1) !important;
+}
+#mobile-page-nav ul {
+    display: flex ;
+    flex-direction: column ;
+    padding: unset ;
+    margin: unset ;
+}
+#mobile-page-nav ul li a {
+    display: block ;
+    width: 100% ;
+    text-align: center ;
+    padding: 18px 0;
+    color: white ;
+    transition-property: text-indent , background-color ;
+    transition-duration: 450ms  ;
+    transition-timing-function: ease ;
+}
+#mobile-page-nav ul li a:hover {
+    background-color: var(--color-3);
+    text-indent: 10px ;
+}
+#mobile-page-nav ul li a i {
+    font-size: 20px ;
+    margin-left: 4px ;
+}

@@ -1,0 +1,42 @@
+#portfolio {
+    background-color: var(--color-5);
+    position: relative ;
+}
+#portfolio .section-title {
+    color : var(--color-8);
+}
+#portfolio .section-describe {
+    color: var(--color-4);
+}
+#portfolios {
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+    row-gap : 35px ;
+}
+.portfolio-image {
+    opacity : 0.75 ;
+    transition : opacity 100ms ease-in;
+    border-radius : 5px ;
+}
+.portfolio-item:hover .portfolio-image {
+    opacity: 1 ;
+}
+.portfolio-name {
+    text-align: center ;
+}
+.portfolio-controller {
+    color : var(--color-4);
+    position : absolute;
+    top: 50% ;
+    transform: translateY(-50%);
+    font-size: 30px ;
+    cursor: pointer ;
+    display: none;
+}
+#portfolio-next-controller {
+    right : 1% ;
+}
+#portfolio-prev-controller {
+    left: 1% ;
+}

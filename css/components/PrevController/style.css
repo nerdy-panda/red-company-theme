@@ -1,0 +1,21 @@
+.prev-controller {
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    top: 50%;
+    left: 5% ;
+    transform: translateY(-50%);
+    color: white;
+    background-color: rgba(0,0,0,0.4);
+    transition: background-color 300ms ease;
+    font-size: 26px;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 100% ;
+}
+.prev-controller:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+.prev-controller i {
+    transform: translateY(2px);
+}

@@ -1,0 +1,20 @@
+@media screen and (min-width: 577px) {
+    .hero-controller {
+        background-color: rgba(0,0,0,0.4);
+        transition: background-color 100ms ease ;
+        border-radius: 100% ;
+        bottom: unset;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    .hero-controller:hover {
+        background-color: rgba(0,0,0,0.8);
+    }
+    #hero-next-controller {
+        left: unset ;
+        right : 3%
+    }
+    #hero-prev-controller {
+        left: 3% ;
+    }
+}

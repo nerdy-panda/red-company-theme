@@ -1,0 +1,12 @@
+.section .container {
+    padding : 40px 0 ;
+}
+.section-title {
+    margin: unset ;
+}
+.section-describe {
+    margin-bottom: 35px ;
+}
+.section-title , .section-describe {
+    text-align: center ;
+}

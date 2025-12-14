@@ -1,0 +1,8 @@
+@media screen and (min-width: 993px) {
+    #team-items {
+        column-gap: 2%;
+    }
+    .team-item {
+        width: 32%;
+    }
+}

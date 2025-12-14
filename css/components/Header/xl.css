@@ -1,0 +1,38 @@
+@media screen and (min-width : 1201px) {
+    .page-nav-active-item a {
+        background-color: var(--color-3);
+    }
+    #page-header {
+        height: 110px ;
+    }
+    #page-header-container {
+        height: 100% ;
+    }
+    #page-nav {
+        display: block ;
+    }
+    #page-nav ul {
+        display: flex ;
+        column-gap: 12px ;
+    }
+    #page-nav ul li a {
+        display: inline-block;
+        padding: 16px;
+        color: white ;
+        border-radius: 3px ;
+    }
+    #page-nav ul li a:hover {
+    }
+    .page-nav-icon{
+        font-size: 19px ;
+        margin-left: 5px;
+    }
+    .nav-text {
+        font-size: 15px;
+        vertical-align: 2px;
+    }
+    #toggle-menu-button-container {
+        display: none ;
+    }
+    
+}

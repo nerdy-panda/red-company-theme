@@ -1,0 +1,30 @@
+#recently-comments {
+    background-color : var(--color-2);
+    position: relative ;
+}
+#recently-comments .section-title {
+    color : white ;
+}
+#recently-comments .section-describe {
+    color : var(--color-7);
+}
+.comment-profile {
+    display: flex;
+    justify-content: center ;
+    align-items: baseline;
+    column-gap: 12px ;
+}
+.comment-user-thumbnail {
+    border : 4px solid #fff;
+    border-radius : 100% ;
+}
+.comment-user-name {
+    align-self: center;
+}
+.comment-user-name ,
+.comment-body {
+    color : white ;
+}
+.comment-body {
+    text-align: center ;
+}

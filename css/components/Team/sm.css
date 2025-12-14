@@ -1,0 +1,12 @@
+@media screen and (min-width: 577px) {
+    #team-items {
+        flex-direction: row ;
+        align-items: unset ;
+        flex-wrap: wrap;
+        justify-content: center ;
+        column-gap: 10% ;
+    }
+    .team-item {
+        width: 45%;
+    }
+}

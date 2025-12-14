@@ -1,0 +1,59 @@
+#team {
+    background-color : var(--color-4);
+}
+#team .container {
+}
+#team .section-title ,
+#team .section-describe {
+    color : white ;
+}
+#team-items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 30px ;
+}
+.team-item {
+    width: 70% ;
+    background-color : white ;
+    text-align: center ;
+    padding : 25px 12px 12px 12px ;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.team-item-image {
+    width : 146px ;
+    height : 146px ;
+    border: 6px solid var(--color-4);
+    border-radius: 100%;
+    opacity: 0.8;
+    transition-property: border , opacity ;
+    transition-duration: 120ms ;
+    transition-timing-function: linear ;
+}
+.team-item:hover .team-item-image {
+    opacity: 1 ;
+    border-color: var(--color-1) ;
+}
+.team-item-name {
+    color : var(--color-4);
+}
+.team-item-role {
+    color : var(--color-2);
+}
+.team-item-follow-button {
+    display: inline-block;
+    width: 100% ;
+    direction: ltr;
+    text-align: center  ;
+    background-color : var(--color-4);
+    color: white ;
+    border-radius: 10px ;
+    padding: 10px ;
+    box-sizing: border-box;
+    font-size: 20px ;
+    transition : background-color 100ms ease-in ;
+}
+.team-item-follow-button:hover {
+    background-color: var(--color-6);
+}

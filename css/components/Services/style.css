@@ -1,0 +1,22 @@
+#services {
+    background-color: var(--color-3);
+}
+#services-question {
+    color : white ;
+}
+#services-answer {
+    color : #e64c3c;
+}
+
+#service-items {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px ;
+    align-items: center;
+}
+.service-item {
+    text-align: center ;
+}
+.service-item-title , .service-item-descibe {
+    color : white ;
+}
